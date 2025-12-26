@@ -1,0 +1,74 @@
+.app{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #020202;   
+}
+
+.navbar{
+    background-color: #822222;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+}
+.nav-left, .nav-center, .nav-right{
+    
+    padding: 10px;
+}
+.spotify-icon{
+    padding-left: 30px;
+    width: 40px;
+    height: 40px;
+    background-color: #333;
+    margin-left: 10px;
+}
+.home-icon{
+    padding-left: 30px;
+    width: 40px;
+    height: 4px;
+    background-color: #333;
+}
+.search-button{
+    background-color: #555;
+    color: rgb(223, 216, 216);
+    border: none;
+    width: 250px;
+    /* padding: 10px 15px 10px 15px; */
+    /* height: 35px;
+    padding-top: 5px;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: background-color 0.3s;
+    border-radius:5%;
+    margin-left: 40px;
+    margin-top: 2px;
+    margin-bottom: 5px;
+    width: 300px;
+
+}
+.search-button:hover{
+    background-color: #434343;
+}
+.bell{
+    padding-left: 10px;
+    width: 25px;
+    height: 25px;
+    background-color: #333;
+    margin-left: 40px;
+    margin-top: 7px;
+} */
+/* .install-app{
+    background-color: #302f2f;
+    color: rgb(223, 216, 216);
+    border: none;
+    width: 100px;
+    height: 35px;
+    padding-top: 5px;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: background-color 0.3s;
+    border-radius:5%;
+    margin-left: 40px;
+    margin-top: 2px;
+    margin-bottom: 5px;
+}

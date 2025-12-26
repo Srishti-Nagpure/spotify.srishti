@@ -1,0 +1,224 @@
+.app{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #5f5959;
+}
+.navbar{
+    background-color: #000000;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    /* height:60px; */
+}
+.nav-left, .nav-center, .nav-right{
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+.nav-left{
+    display: flex   ;
+    justify-content: flex-start;
+}
+.nav-mid{
+    
+    justify-content: center;
+}
+.nav-right{
+    
+    justify-content: flex-end;
+}
+.spotify-icon{
+    padding-left: 30px;
+    width: 40px;
+    height: 40px;
+    background-color: #1f1f1f;
+    margin-left: 10px;
+}
+.homeicon{
+    padding-left: 30px;
+    width: 40px;
+    height: 40px;
+    background-color: #7a3131;
+
+}
+.friend{
+    padding-left: 10px;
+    padding-right: 10px;
+    width: 25px;
+    height: 65px;
+    background-color: #b82626;
+    margin-right: 10px;
+    margin-top: 7px;
+}
+
+.bell{
+    padding-left: 10px;
+    width: 25px;
+    height: 25px;
+    background-color: #141414;
+    margin-left: 40px;
+    margin-top: 7px;
+    margin-right:30px;
+}
+.install-app{
+    background-color: #907272;
+    color: rgb(223, 216, 216);
+    border: none;
+    width: 100px;
+    height: 35px;
+    padding-top: 5px;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: background-color 0.3s;
+    border-radius:5%;
+    margin-left: 40px;
+    margin-top: 2px;
+    margin-bottom: 5px;
+    font-style:arabic ;
+    font-size: 17px;
+    
+
+}
+.search-button{
+    background-color: #713030;
+    color: rgb(202, 197, 197);
+    border: none;
+    width: 400px;
+    height: 35px;
+    padding-top: 5px;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: background-color 0.3s;
+    border-radius:5%;
+    margin-left: 40px;
+    margin-top: 35px;
+    margin-bottom: 5px;
+    
+}
+.search-button:hover{
+    background-color: #7a1515;
+}
+.profile{
+    /* padding-left: 10px; */
+    width: 35px;
+    height: 35px;
+    background-color: #de5013;
+    /* margin-left: 40px; */
+    margin-top: 7px;
+    color:#000000;
+    border-radius:50%;
+    text-align:center;
+    line-height:35px;
+    font-weight:bold;
+}
+
+.main-content{
+    background-color: #e51a76;
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+}
+.sidebar{
+    background-color:#b34476
+}
+
+.sidebar-image{
+    height:50px;
+    width:50px;
+    border-radius:50%;
+    padding: 10px;
+
+}
+.main{
+    display:flex;
+    flex-direction:column;
+}
+.first{
+    display: flex;
+    /* flex-direction: row; */
+    background-color:#30b090;
+    /* justify-content: flex-start; */
+    padding: 20px;
+
+}
+.first-button{
+    background-color: rgb(33, 33, 33);
+    border:solid black 1px;
+    border-radius:10px;
+    margin-right:20px;
+    padding:5px;
+    color:whitesmoke
+}
+.second{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:10px;
+    padding:20px;
+    background-color: black;
+    width:152vh;
+
+}
+.second-button{
+    border:solid black 1px;
+    border-radius:10px;
+    padding:5px;
+    background-color:#713030;
+    color:whitesmoke;
+    text-align: center;
+    font-size: large;
+    line-height: 50px;
+
+}
+.third{
+    background-color:#303030;
+    padding:20px;
+    display:flex;
+    flex-direction: row;
+
+}
+.third-button{
+    border:solid black 1px;
+    border-radius:10px;
+    padding:5px;
+    margin-right:20px;
+    background-color:#713030;
+    color:whitesmoke;
+   
+}
+#arijit{
+    height:150px;
+    width:150px;
+    border: solid transparent 5px;
+    border-radius:50%;
+}
+#tylor{
+    height:150px;
+    width:150px;
+    border: solid transparent 5px;
+    border-radius:50%;
+}
+#shreya{
+    height:150px;
+    width:150px;
+    border: solid transparent 5px;
+    border-radius:50%;
+}
+#justin{
+    height:150px;
+    width:150px;
+    border: solid transparent 5px;
+    border-radius:50%;
+}
+#junkook{
+    height:150px;
+    width:150px;
+    border: solid transparent 5px;
+    border-radius:50%;
+}
+#ed{
+    height:150px;
+    width:150px;
+    border: solid transparent 5px;
+    border-radius:50%;
+}
